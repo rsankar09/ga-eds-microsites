@@ -1,53 +1,50 @@
 /*
- * ivy-llc theme tokens. Loaded by scripts/site-switch.js, which also adds body.site-ivy-llc.
- * The root styles/styles.css still loads first from head.html.
- * Verify the brand hex values against the Ivy / Global Atlantic brand guide.
+ * ivy-llc theme. Loaded by scripts/site-switch.js, which also adds body.site-ivy-llc.
+ * Matches https://ivyllc.com/: one centered ~750px frame holding header, green title
+ * banner, two-column content and a boxed footer.
  */
 body.site-ivy-llc {
-  --brand-color: #003b5c;          /* deep navy */
-  --accent-color: #4f8a3c;         /* ivy green */
-  --heading-color: #003b5c;
-  --text-color: #2b2f33;
-  --text-muted-color: #5c6670;
-  --link-color: #005a8b;
-  --link-hover-color: #003b5c;
-  --background-color: #fff;
-  --surface-color: #f3f6f8;
-  --rule-color: #d9e0e5;
+  --ivy-green-top: #6fa336;
+  --ivy-green-bottom: #3c8b56;
+  --ivy-link: #4a8a2a;
+  --ivy-text: #222;
+  --ivy-heading: #1d2b3a;
+  --ivy-rule: #dcdcdc;
+  --ivy-footer-bg: #d7e2e4;
 
-  --header-background: #fff;
-  --footer-background: #f3f6f8;
-  --footer-text-color: #2b2f33;
-  --footer-heading-color: #003b5c;
-  --footer-rule-color: #d9e0e5;
+  --frame-width: 752px;
+  --frame-padding: 32px;
+  --ivy-font: "Helvetica Neue", helvetica, arial, sans-serif;
 
-  --heading-font-family: "Source Serif 4", georgia, "Times New Roman", serif;
-  --body-font-family: "Source Sans 3", "Helvetica Neue", arial, sans-serif;
+  /* boilerplate styles.css reserves header { height: var(--nav-height) } (64px).
+     Ivy header = 20px + 52px logo + 20px padding. */
+  --nav-height: 92px;
 
-  --heading-font-size-xl: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
-  --heading-font-size-s: 1.25rem;
-  --body-font-size-l: 1.2rem;
-  --body-font-size-m: 1.0625rem;
-  --body-font-size-s: 0.95rem;
-  --body-font-size-xs: 0.8rem;
-
-  --content-max-width: 1120px;
-  --page-gutter: clamp(20px, 5vw, 48px);
-  --logo-height: 56px;
-  --footer-logo-height: 44px;
-  --nav-height: 105px;
-
-  color: var(--text-color);
-  font-family: var(--body-font-family);
-  background: var(--background-color);
+  color: var(--ivy-text);
+  font-family: var(--ivy-font);
+  font-size: 15px;
+  background: #fff;
 }
 
+body.site-ivy-llc h1,
+body.site-ivy-llc h2,
+body.site-ivy-llc h3 {
+  font-family: var(--ivy-font);
+}
+
+/* the frame: every section's content shares one centered width, no side padding */
 body.site-ivy-llc main > .section > div {
-  max-width: var(--content-max-width);
-  padding-inline: var(--page-gutter);
+  max-width: var(--frame-width);
   margin-inline: auto;
+  padding-inline: 0;
+}
+
+body.site-ivy-llc main > .section {
+  padding: 0;
+  margin: 0;
 }
 
 @media (width < 600px) {
-  body.site-ivy-llc { --nav-height: 78px; }
+  /* 14px + 44px logo + 14px padding */
+  body.site-ivy-llc { --nav-height: 72px; --frame-padding: 20px; }
 }
