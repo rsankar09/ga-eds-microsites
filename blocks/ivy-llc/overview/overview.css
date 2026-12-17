@@ -1,0 +1,111 @@
+.overview .overview-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+  gap: 64px;
+  padding: 16px 0 64px;
+}
+
+.overview .overview-layout.overview-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.overview .overview-body {
+  max-width: 68ch;
+  font-size: var(--body-font-size-m);
+  line-height: 1.7;
+}
+
+.overview .overview-body p { margin: 0 0 1.1em; }
+
+.overview .overview-body ul {
+  margin: 0 0 1.4em;
+  padding: 0;
+  list-style: none;
+}
+
+.overview .overview-body li {
+  position: relative;
+  padding: 6px 0 6px 24px;
+}
+
+.overview .overview-body li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.05em;
+  width: 10px;
+  height: 2px;
+  background: var(--accent-color);
+}
+
+.overview .overview-aside {
+  align-self: start;
+  padding: 28px;
+  background: var(--surface-color);
+  border-top: 3px solid var(--brand-color);
+}
+
+.overview .overview-aside-heading {
+  margin: 0 0 16px;
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-s);
+  font-weight: 600;
+  color: var(--heading-color);
+}
+
+/* reuse quick-links styles inside the sidebar */
+.overview .overview-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule-color);
+}
+
+.overview .overview-links li { border-bottom: 1px solid var(--rule-color); }
+
+.overview .overview-links .quick-links-link {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.overview .overview-links .quick-links-link:hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.overview .overview-links .quick-links-link:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 2px;
+}
+
+.overview .overview-links .quick-links-type {
+  flex-shrink: 0;
+  padding: 1px 6px;
+  border: 1px solid currentcolor;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted-color);
+}
+
+@media (width < 900px) {
+  .overview .overview-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
+.overview .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

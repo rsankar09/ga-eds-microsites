@@ -1,0 +1,61 @@
+
+
+AEM Code Sync is now connected to the following GitHub repository for rsankar09 / ga-eds-microsites:
+
+GIt Hub:
+
+AEM boilerplate:
+https://github.com/adobe-rnd/aem-boilerplate-xwalk
+
+Project Code:
+https://github.com/rsankar09/ga-eds-microsites
+
+Code Sync:
+https://github.com/apps/aem-code-sync
+
+https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main
+
+
+Site Name:
+ga-microsites
+
+Project URL:
+https://main--ga-eds-microsites--rsankar09.aem.live
+
+
+- https://ivyllc.com
+- https://ivy2llc.com
+- https://globalatlantic144a.com
+- https://ga144a-prod-ow2.acquia.globalatlantic.com/
+- https://fsgprospectus.com/n4-fsg
+- https://fsg2prospectus.com/n4-fsg-2
+
+
+Review the configuration below, then save to finish setting up your site.
+
+Code
+GitHub
+https://github.com/rsankar09/ga-eds-microsites
+Content
+Other (bring your own markup)
+https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main
+Users
+Site (1)
+rajan.sankara@gmail.com — admin
+
+
+Set up AEM for rsankar09 / ga-eds-microsites.
+Configured 1 site user:
+rajan.sankara@gmail.com — admin
+Set the content source to https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main (Other (bring your own markup)).
+Started AEM Code Sync for your GitHub repository.
+What's next:
+Manage your content:
+https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main
+Check your site:
+Preview: https://main--ga-eds-microsites--rsankar09.aem.page/
+
+Live: https://main--ga-eds-microsites--rsankar09.aem.live/
+
+
+
