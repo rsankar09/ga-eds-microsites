@@ -35,13 +35,11 @@ export function buildLinkList(anchors) {
       link.dataset.fileType = type;
       link.target = '_blank';
       link.rel = 'noopener';
-      const badge = document.createElement('span');
-      badge.className = 'quick-links-type';
-      badge.textContent = type.toUpperCase();
+      // no visible badge (matches ivyllc.com); screen readers still hear the file type
       const sr = document.createElement('span');
       sr.className = 'visually-hidden';
       sr.textContent = ` (${type.toUpperCase()}, opens in a new tab)`;
-      link.append(badge, sr);
+      link.append(sr);
     } else if (link.origin !== window.location.origin) {
       link.target = '_blank';
       link.rel = 'noopener';
