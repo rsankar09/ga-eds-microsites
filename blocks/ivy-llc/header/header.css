@@ -1,19 +1,17 @@
 header .header {
-  background: var(--header-background, var(--background-color));
-  border-bottom: 1px solid var(--rule-color);
+  background: #fff;
 }
 
 header .header-wrapper-inner {
-  max-width: var(--content-max-width);
+  box-sizing: border-box;
+  max-width: var(--frame-width, 752px);
   margin: 0 auto;
-  padding: 24px var(--page-gutter);
+  padding: 34px var(--frame-padding, 48px) 27px;
 }
 
 header .header-nav {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+  justify-content: center;
 }
 
 header .header-brand a {
@@ -23,24 +21,18 @@ header .header-brand a {
 
 header .header-brand img {
   width: auto;
-  height: var(--logo-height, 56px);
+  height: var(--logo-height, 80px);
 }
 
 header .header-brand a:focus-visible {
-  outline: 2px solid var(--link-color);
+  outline: 2px solid var(--ivy-link, #4a8a2a);
   outline-offset: 4px;
 }
 
 header .header-links {
-  display: flex;
-  gap: 24px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: var(--body-font-size-s);
+  display: none;
 }
 
-@media (width < 600px) {
-  header .header-wrapper-inner { padding-block: 16px; }
-  header .header-brand img { height: calc(var(--logo-height, 56px) * 0.8); }
+@media (width < 900px) {
+  header .header-wrapper-inner { padding-block: 20px; }
 }
