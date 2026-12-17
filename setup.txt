@@ -25,9 +25,7 @@ https://main--ga-eds-microsites--rsankar09.aem.live
 
 - https://ivyllc.com
 - https://ivy2llc.com
-- https://globalatlantic144a.com
 - https://ga144a-prod-ow2.acquia.globalatlantic.com/
-- https://fsgprospectus.com/n4-fsg
 - https://fsg2prospectus.com/n4-fsg-2
 
 
