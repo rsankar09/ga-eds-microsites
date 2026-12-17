@@ -1,0 +1,48 @@
+/*
+ * ivy-llc theme tokens. Loaded by scripts/microsite.js -> applySiteTheme().
+ * Common styles.css should define defaults for every token used here.
+ * Verify the brand hex values against the Ivy / Global Atlantic brand guide.
+ */
+body.site-ivy-llc {
+  --brand-color: #003b5c;          /* deep navy */
+  --accent-color: #4f8a3c;         /* ivy green */
+  --heading-color: #003b5c;
+  --text-color: #2b2f33;
+  --text-muted-color: #5c6670;
+  --link-color: #005a8b;
+  --link-hover-color: #003b5c;
+  --background-color: #fff;
+  --surface-color: #f3f6f8;
+  --rule-color: #d9e0e5;
+
+  --header-background: #fff;
+  --footer-background: #f3f6f8;
+  --footer-text-color: #2b2f33;
+  --footer-heading-color: #003b5c;
+  --footer-rule-color: #d9e0e5;
+
+  --heading-font-family: "Source Serif 4", georgia, "Times New Roman", serif;
+  --body-font-family: "Source Sans 3", "Helvetica Neue", arial, sans-serif;
+
+  --heading-font-size-xl: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  --heading-font-size-s: 1.25rem;
+  --body-font-size-l: 1.2rem;
+  --body-font-size-m: 1.0625rem;
+  --body-font-size-s: 0.95rem;
+  --body-font-size-xs: 0.8rem;
+
+  --content-max-width: 1120px;
+  --page-gutter: clamp(20px, 5vw, 48px);
+  --logo-height: 56px;
+  --footer-logo-height: 44px;
+
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  background: var(--background-color);
+}
+
+body.site-ivy-llc main > .section > div {
+  max-width: var(--content-max-width);
+  padding-inline: var(--page-gutter);
+  margin-inline: auto;
+}
