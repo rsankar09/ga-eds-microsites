@@ -1,0 +1,39 @@
+.page-title-wrapper {
+  background: var(--page-title-background, transparent);
+}
+
+.page-title {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 48px 0 24px;
+}
+
+.page-title .page-title-heading {
+  margin: 0;
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-xl);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--heading-color);
+  text-wrap: balance;
+}
+
+.page-title .page-title-heading::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 3px;
+  margin-top: 20px;
+  background: var(--accent-color);
+}
+
+.page-title .page-title-subtitle {
+  max-width: 60ch;
+  margin: 16px 0 0;
+  font-size: var(--body-font-size-l);
+  color: var(--text-muted-color);
+}
+
+@media (width < 600px) {
+  .page-title { padding-top: 32px; }
+}
