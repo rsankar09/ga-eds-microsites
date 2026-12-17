@@ -34,6 +34,11 @@
         {
           "...": "../blocks/*/_*.json#/definitions"
         }
+      ],
+      "components": [
+        {
+          "...": "../blocks/ivy-llc/*/_*.json#/definitions"
+        }
       ]
     }
   ]

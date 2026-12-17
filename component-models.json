@@ -226,5 +226,39 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "overview",
+    "fields": [
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "body",
+        "label": "Description"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "sidebar",
+        "label": "Sidebar (heading + links)"
+      }
+    ]
+  },
+  {
+    "id": "page-title",
+    "fields": [
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "title",
+        "label": "Title"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "subtitle",
+        "label": "Subtitle (optional)"
+      }
+    ]
   }
 ]

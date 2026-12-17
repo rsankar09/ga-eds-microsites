@@ -19,5 +19,8 @@
   },
   {
     "...": "../blocks/*/_*.json#/models"
+  },
+  {
+    "...": "../blocks/ivy-llc/*/_*.json#/models"
   }
 ]
