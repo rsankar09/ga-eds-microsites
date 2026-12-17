@@ -1,1 +1,27 @@
-Test
+<meta
+  http-equiv="Content-Security-Policy"
+  content="script-src 'nonce-aem' 'strict-dynamic' 'unsafe-inline' http: https:; base-uri 'self'; object-src 'none';"
+  move-to-http-header="true"
+>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<script nonce="aem">
+  (() => {
+    const FOLDERS = ['ivy-llc'];
+    const DOMAINS = { 'ivyllc.com': 'ivy-llc', 'www.ivyllc.com': 'ivy-llc' };
+    const { hostname, pathname } = window.location;
+    const parts = [
+      ...hostname.split('.')[0].split('--'),
+      ...pathname.split('/').map((seg) => seg.replace(/\.html$/, '')),
+    ];
+    const site = DOMAINS[hostname] || parts.find((p) => FOLDERS.includes(p));
+    const base = site ? `/${site}` : '';
+    const add = (tag, attrs) => {
+      const el = document.createElement(tag);
+      Object.assign(el, attrs);
+      document.head.append(el);
+    };
+    add('link', { rel: 'stylesheet', href: `${base}/styles/styles.css` });
+    add('script', { type: 'module', src: `${base}/scripts/aem.js` });
+    add('script', { type: 'module', src: `${base}/scripts/scripts.js` });
+  })();
+</script>
