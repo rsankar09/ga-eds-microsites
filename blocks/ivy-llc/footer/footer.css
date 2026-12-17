@@ -33,7 +33,7 @@ footer address strong {
   margin-bottom: 4px;
   color: var(--footer-heading-color, inherit);
 }
-
+footer address strong + br { display: none; }
 footer .footer-brand a { display: inline-block; line-height: 0; }
 footer .footer-brand img { height: var(--footer-logo-height, 44px); width: auto; }
 footer .footer-brand p { margin: 0; }

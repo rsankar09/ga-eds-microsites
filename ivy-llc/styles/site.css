@@ -35,6 +35,7 @@ body.site-ivy-llc {
   --page-gutter: clamp(20px, 5vw, 48px);
   --logo-height: 56px;
   --footer-logo-height: 44px;
+  --nav-height: 105px;
 
   color: var(--text-color);
   font-family: var(--body-font-family);
@@ -45,4 +46,8 @@ body.site-ivy-llc main > .section > div {
   max-width: var(--content-max-width);
   padding-inline: var(--page-gutter);
   margin-inline: auto;
+}
+
+@media (width < 600px) {
+  body.site-ivy-llc { --nav-height: 78px; }
 }
