@@ -21,7 +21,7 @@ const SHARED_CODE = 'microsites';
 
 const SITES = {
   'ivy-llc': {},
-  'ivy2-llc': { theme: 'ivy-llc' },
+  'ivy2llc': { theme: 'ivy-llc' },
   'ga-144a': { footer: false },
 };
 
