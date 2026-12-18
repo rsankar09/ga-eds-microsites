@@ -1,7 +1,7 @@
 /*
  * ivy-llc theme. Loaded by scripts/site-switch.js, which also adds body.site-ivy-llc.
- * Matches https://ivyllc.com/: one centered ~750px frame holding header, green title
- * banner, two-column content and a boxed footer.
+ * Matches https://ivyllc.com/: one centered 1140px frame holding header, green title
+ * banner, two-column content and a boxed footer. Sizes measured from the live site.
  */
 body.site-ivy-llc {
   --ivy-green-top: #6fa336;
@@ -12,17 +12,19 @@ body.site-ivy-llc {
   --ivy-rule: #dcdcdc;
   --ivy-footer-bg: #d7e2e4;
 
-  --frame-width: 752px;
-  --frame-padding: 32px;
+  --frame-width: 1140px;
+  --frame-padding: 48px;
+  --logo-height: 80px;
   --ivy-font: "Helvetica Neue", helvetica, arial, sans-serif;
 
   /* boilerplate styles.css reserves header { height: var(--nav-height) } (64px).
-     Ivy header = 20px + 52px logo + 20px padding. */
-  --nav-height: 92px;
+     Ivy header = 34px + 80px logo + 27px padding. */
+  --nav-height: 141px;
 
   color: var(--ivy-text);
   font-family: var(--ivy-font);
-  font-size: 15px;
+  font-size: 13px;
+  line-height: 1.5;
   background: #fff;
 }
 
@@ -44,7 +46,7 @@ body.site-ivy-llc main > .section {
   margin: 0;
 }
 
-@media (width < 600px) {
-  /* 14px + 44px logo + 14px padding */
-  body.site-ivy-llc { --nav-height: 72px; --frame-padding: 20px; }
+@media (width < 900px) {
+  /* 20px + 56px logo + 20px padding */
+  body.site-ivy-llc { --nav-height: 96px; --frame-padding: 24px; --logo-height: 56px; font-size: 15px; }
 }
