@@ -1,5 +1,6 @@
 import { getMetadata } from '../../../scripts/aem.js';
 import loadFragment from '../../scripts/fragment-utils.js';
+
 /**
  * Footer (ivy-llc)
  * Authored as the /footer fragment:

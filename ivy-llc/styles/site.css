@@ -1,30 +1,27 @@
 /*
  * ivy-llc theme. Loaded by scripts/site-switch.js, which also adds body.site-ivy-llc.
- * Matches https://ivyllc.com/: one centered 1140px frame holding header, green title
- * banner, two-column content and a boxed footer. Sizes measured from the live site.
+ * Values taken from the original ivyllc.com stylesheet (Drupal / Bootstrap 3):
+ * 1140px container, Helvetica Neue 14px, hero banner, 2/3 + 1/3 content, boxed footer.
  */
 body.site-ivy-llc {
-  --ivy-green-top: #6fa336;
-  --ivy-green-bottom: #3c8b56;
-  --ivy-link: #4a8a2a;
-  --ivy-text: #222;
-  --ivy-heading: #1d2b3a;
-  --ivy-rule: #dcdcdc;
-  --ivy-footer-bg: #d7e2e4;
+  --ivy-hero-gradient: linear-gradient(to bottom, #92b774 0%, #649b24 1%, #58a813 2%, #59a213 3%, #58a410 5%, #58a217 6%, #58a217 26%, #55a214 28%, #499e1d 34%, #409b22 39%, #3d9c28 43%, #32982a 47%, #309630 51%, #299434 55%, #22923c 59%, #1c923e 62%, #198f41 65%, #128e45 68%, #098e4c 73%, #078d50 75%, #008b52 78%, #018a52 100%);
+  --ivy-text: #012639;
+  --ivy-link: #2e7c27;
+  --ivy-rule: #cfcfcf;
+  --ivy-footer-bg: #d6e3e6;
 
   --frame-width: 1140px;
-  --frame-padding: 48px;
   --logo-height: 80px;
   --ivy-font: "Helvetica Neue", helvetica, arial, sans-serif;
 
   /* boilerplate styles.css reserves header { height: var(--nav-height) } (64px).
-     Ivy header = 34px + 80px logo + 27px padding. */
-  --nav-height: 141px;
+     Ivy header = 20px margin + 80px logo + 20px margin (original .logo-header img). */
+  --nav-height: 120px;
 
-  color: var(--ivy-text);
+  color: #333;
   font-family: var(--ivy-font);
-  font-size: 13px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.42857;
   background: #fff;
 }
 
@@ -46,7 +43,6 @@ body.site-ivy-llc main > .section {
   margin: 0;
 }
 
-@media (width < 900px) {
-  /* 20px + 56px logo + 20px padding */
-  body.site-ivy-llc { --nav-height: 96px; --frame-padding: 24px; --logo-height: 56px; font-size: 15px; }
+@media (width < 768px) {
+  body.site-ivy-llc { --nav-height: 96px; --logo-height: 56px; }
 }

@@ -1,20 +1,22 @@
+/* original: .hero-banner + .hero-banner h2.hero-banner-text */
 .page-title {
   display: flex;
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  min-height: 192px;
-  padding: 40px var(--frame-padding, 32px);
-  background: linear-gradient(180deg, var(--ivy-green-top, #6fa336) 0%, var(--ivy-green-bottom, #3c8b56) 75%);
+  height: 300px;
+  padding: 0 30px;
+  background: #018a52;
+  background: var(--ivy-hero-gradient, linear-gradient(to bottom, #58a217 0%, #018a52 100%));
   text-align: center;
 }
 
 .page-title .page-title-heading {
   margin: 0;
   font-family: var(--ivy-font, "Helvetica Neue", helvetica, arial, sans-serif);
-  font-size: clamp(1.75rem, 1.2rem + 2.4vw, 2.5rem);
+  font-size: 60px;
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.1;
   color: #fff;
   text-wrap: balance;
 }
@@ -24,6 +26,11 @@
   color: #fff;
 }
 
-@media (width < 600px) {
-  .page-title { min-height: 140px; }
+@media (width >= 768px) and (width <= 1024px) {
+  .page-title .page-title-heading { font-size: 45px; }
+}
+
+@media (width < 768px) {
+  .page-title { height: auto; min-height: 200px; padding: 40px 20px; }
+  .page-title .page-title-heading { font-size: 30px; }
 }

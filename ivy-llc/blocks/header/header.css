@@ -1,12 +1,13 @@
+/* original: .logo-header img { margin: 20px 0; } logo centered */
 header .header {
   background: #fff;
 }
 
 header .header-wrapper-inner {
   box-sizing: border-box;
-  max-width: var(--frame-width, 752px);
+  max-width: var(--frame-width, 1140px);
   margin: 0 auto;
-  padding: 20px var(--frame-padding, 32px);
+  padding: 20px 15px;
 }
 
 header .header-nav {
@@ -21,19 +22,14 @@ header .header-brand a {
 
 header .header-brand img {
   width: auto;
-  height: 52px;
+  height: var(--logo-height, 80px);
 }
 
 header .header-brand a:focus-visible {
-  outline: 2px solid var(--ivy-link, #4a8a2a);
+  outline: 2px solid var(--ivy-link, #2e7c27);
   outline-offset: 4px;
 }
 
 header .header-links {
   display: none;
-}
-
-@media (width < 600px) {
-  header .header-wrapper-inner { padding-block: 14px; }
-  header .header-brand img { height: 44px; }
 }
