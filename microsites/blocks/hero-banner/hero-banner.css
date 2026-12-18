@@ -1,0 +1,14 @@
+/* shared base; each site's styles/site.css sets height, background and type */
+.hero-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 200px;
+  padding: 0 30px;
+  background: #333;
+  text-align: center;
+}
+
+.hero-banner .hero-banner-heading { margin: 0; color: #fff; text-wrap: balance; }
+.hero-banner .hero-banner-subtitle { margin: 12px 0 0; color: #fff; }

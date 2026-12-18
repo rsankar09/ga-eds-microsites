@@ -1,0 +1,225 @@
+/*
+ * ga-144a theme. Loaded by scripts/site-switch.js (which adds body.site-ga-144a). Blocks are shared in /microsites.
+ * Values taken from the original ga144a stylesheet (Drupal / Bootstrap 3).
+ */
+body.site-ga-144a {
+  --ga-text: #012639;
+  --ga-link: #2e7c27;
+  --ga-footer-bg: #dfe5ef;
+  --ga-banner-fallback: #0b2d5c;
+
+  --frame-width: 1140px;
+  --ga-font: "Helvetica Neue", helvetica, arial, sans-serif;
+
+  color: #333;
+  font-family: var(--ga-font);
+  font-size: 14px;
+  line-height: 1.42857;
+  background: #fff;
+}
+
+/* The logo is sized by width (30% of the frame), so its height depends on the image.
+   Let the header take its natural height instead of the boilerplate's fixed 64px. */
+body.site-ga-144a header {
+  height: auto;
+}
+
+body.site-ga-144a h1,
+body.site-ga-144a h2,
+body.site-ga-144a h3 {
+  font-family: var(--ga-font);
+}
+
+body.site-ga-144a main > .section > div {
+  max-width: var(--frame-width);
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+body.site-ga-144a main > .section {
+  padding: 0;
+  margin: 0;
+}
+
+/* ===== block styles (shared blocks in /microsites, styled for ga-144a) ===== */
+
+/* ---------- header ---------- */
+
+body.site-ga-144a header .header {
+  background: #fff;
+}
+
+body.site-ga-144a header .header-wrapper-inner {
+  box-sizing: border-box;
+  max-width: var(--frame-width, 1140px);
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+body.site-ga-144a header .header-nav {
+  display: flex;
+  justify-content: center;
+}
+
+body.site-ga-144a header .header-brand {
+  width: 30%;
+  margin: 20px 0;
+  text-align: center;
+}
+
+body.site-ga-144a header .header-brand a {
+  display: inline-block;
+  width: 100%;
+  line-height: 0;
+}
+
+body.site-ga-144a header .header-brand img {
+  width: 100%;
+  height: auto;
+}
+
+body.site-ga-144a header .header-brand a:focus-visible {
+  outline: 2px solid var(--ga-link, #2e7c27);
+  outline-offset: 4px;
+}
+
+body.site-ga-144a header .header-links {
+  display: none;
+}
+
+@media (width >= 768px) and (width <= 1024px) {
+  body.site-ga-144a header .header-brand {
+    width: 365px;
+  }
+
+}
+@media (width < 768px) {
+  body.site-ga-144a header .header-brand {
+    width: 300px;
+    max-width: 100%;
+  }
+
+}
+/* ---------- hero-banner ---------- */
+
+body.site-ga-144a .hero-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 200px;
+  padding: 0 30px;
+  background-color: var(--ga-banner-fallback, #0b2d5c);
+  background-image: url("blue_banner.jpg");
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+}
+
+body.site-ga-144a .hero-banner .hero-banner-heading {
+  margin: 0;
+  font-family: var(--ga-font, "Helvetica Neue", helvetica, arial, sans-serif);
+  font-size: 35px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff;
+  text-wrap: balance;
+}
+
+body.site-ga-144a .hero-banner .hero-banner-subtitle {
+  margin: 12px 0 0;
+  color: #fff;
+}
+
+@media (width >= 768px) and (width <= 1024px) {
+  body.site-ga-144a .hero-banner .hero-banner-heading {
+    font-size: 25px;
+  }
+
+}
+@media (width < 768px) {
+  body.site-ga-144a .hero-banner {
+    height: auto;
+    min-height: 140px;
+    padding: 30px 20px;
+  }
+
+  body.site-ga-144a .hero-banner .hero-banner-heading {
+    font-size: 22px;
+  }
+
+}
+/* ---------- quick-links ---------- */
+
+body.site-ga-144a .quick-links .quick-links-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  padding: 0 30px;
+  color: var(--ga-text, #012639);
+}
+
+body.site-ga-144a .quick-links .quick-links-main {
+  padding: 60px 15px;
+}
+
+body.site-ga-144a .quick-links .quick-links-heading {
+  margin: 0 0 10px;
+  font-family: var(--ga-font, "Helvetica Neue", helvetica, arial, sans-serif);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--ga-text, #012639);
+}
+
+body.site-ga-144a .quick-links .quick-links-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body.site-ga-144a .quick-links .quick-links-list li::before {
+  content: "\2012\00a0";
+}
+
+body.site-ga-144a .quick-links .quick-links-link {
+  color: var(--ga-link, #2e7c27);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+body.site-ga-144a .quick-links .quick-links-link:hover,
+body.site-ga-144a .quick-links .quick-links-link:focus {
+  color: #1e5a19;
+}
+
+body.site-ga-144a .quick-links .quick-links-link:focus-visible {
+  outline: 2px solid var(--ga-link, #2e7c27);
+  outline-offset: 2px;
+}
+
+body.site-ga-144a .quick-links .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (width >= 768px) and (width <= 1024px) {
+  body.site-ga-144a .quick-links .quick-links-main {
+    padding: 40px 30px 40px 15px;
+  }
+
+}
+@media (width < 768px) {
+  body.site-ga-144a .quick-links .quick-links-layout {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 30px;
+  }
+
+  body.site-ga-144a .quick-links .quick-links-main {
+    padding: 0;
+  }
+
+}

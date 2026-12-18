@@ -1,0 +1,6 @@
+/* shared base; each site's styles/site.css sets sizes and colours */
+header .header-wrapper-inner { box-sizing: border-box; margin: 0 auto; }
+header .header-nav { display: flex; justify-content: center; }
+header .header-brand a { display: inline-block; line-height: 0; }
+header .header-brand img { width: auto; height: 64px; }
+header .header-links { display: none; }

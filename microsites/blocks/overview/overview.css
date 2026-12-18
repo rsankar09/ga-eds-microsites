@@ -1,0 +1,18 @@
+/* shared base; each site's styles/site.css sets spacing, colours and type */
+.overview .overview-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.overview .overview-layout.overview-single { grid-template-columns: minmax(0, 1fr); }
+.overview .overview-links { margin: 0; padding: 0; list-style: none; }
+
+.overview .visually-hidden,
+.quick-links .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (width < 768px) {
+  .overview .overview-layout { grid-template-columns: minmax(0, 1fr); }
+}

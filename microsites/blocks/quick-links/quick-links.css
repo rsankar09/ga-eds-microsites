@@ -1,0 +1,16 @@
+/* shared base; each site's styles/site.css sets spacing, colours and type */
+.quick-links .quick-links-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.quick-links .quick-links-list { margin: 0; padding: 0; list-style: none; }
+
+.quick-links .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (width < 768px) {
+  .quick-links .quick-links-layout { grid-template-columns: minmax(0, 1fr); }
+}
