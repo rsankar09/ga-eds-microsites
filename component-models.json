@@ -228,6 +228,23 @@
     ]
   },
   {
+    "id": "hero-banner",
+    "fields": [
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "title",
+        "label": "Title"
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "subtitle",
+        "label": "Subtitle (optional)"
+      }
+    ]
+  },
+  {
     "id": "overview",
     "fields": [
       {
@@ -245,19 +262,20 @@
     ]
   },
   {
-    "id": "page-title",
+    "id": "quick-links",
     "fields": [
       {
         "component": "text",
         "valueType": "string",
-        "name": "title",
-        "label": "Title"
+        "name": "heading",
+        "label": "Heading",
+        "value": "Quick Links:"
       },
       {
         "component": "richtext",
         "valueType": "string",
-        "name": "subtitle",
-        "label": "Subtitle (optional)"
+        "name": "links",
+        "label": "Links (bulleted list of document links)"
       }
     ]
   }

@@ -21,6 +21,6 @@
     "...": "../blocks/*/_*.json#/models"
   },
   {
-    "...": "../blocks/ivy-llc/*/_*.json#/models"
+    "...": "../microsites/blocks/*/_*.json#/models"
   }
 ]

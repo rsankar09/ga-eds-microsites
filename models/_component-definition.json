@@ -34,10 +34,14 @@
         {
           "...": "../blocks/*/_*.json#/definitions"
         }
-      ],
+      ]
+    },
+    {
+      "title": "Microsites",
+      "id": "microsites",
       "components": [
         {
-          "...": "../blocks/ivy-llc/*/_*.json#/definitions"
+          "...": "../microsites/blocks/*/_*.json#/definitions"
         }
       ]
     }

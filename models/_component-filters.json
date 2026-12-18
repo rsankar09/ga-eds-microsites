@@ -12,6 +12,6 @@
     "...": "../blocks/*/_*.json#/filters"
   },
   {
-    "...": "../blocks/ivy-llc/*/_*.json#/filters"
+    "...": "../microsites/blocks/*/_*.json#/filters"
   }
 ]
