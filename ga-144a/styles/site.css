@@ -110,7 +110,8 @@ body.site-ga-144a .hero-banner {
   height: 200px;
   padding: 0 30px;
   background-color: var(--ga-banner-fallback, #0b2d5c);
-  background-image: url("blue_banner.jpg");
+  /* background-image: url("/content/dam/ga-microsites/blue_banner.jpg"); */
+  background-image: var(--hero-banner-image, url("blue_banner.jpg"));
   background-position: center;
   background-size: cover;
   text-align: center;
